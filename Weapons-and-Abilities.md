@@ -4,4 +4,4 @@
 
 **Abilities**:
 
-* Invisibility
+* [Invisibility](https://github.com/matthewlou/sturdy-guacamole/wiki/Invisibility)
