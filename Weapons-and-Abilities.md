@@ -1,0 +1,7 @@
+**Weapons**:
+
+*Gladius
+
+**Abilities**:
+
+*Invisibility
