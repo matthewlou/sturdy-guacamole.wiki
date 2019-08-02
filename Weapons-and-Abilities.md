@@ -1,7 +1,7 @@
 **Weapons**:
 
-*Gladius
+* Gladius
 
 **Abilities**:
 
-*Invisibility
+* Invisibility
