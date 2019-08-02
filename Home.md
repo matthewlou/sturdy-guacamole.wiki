@@ -1,4 +1,4 @@
-Welcome to the ollie wiki!
+Official Ollie wiki.
 
 Links
- * Weapons/Abilities
+ * 
