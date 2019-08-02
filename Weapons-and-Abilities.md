@@ -1,6 +1,6 @@
 **Weapons**:
 
-* Gladius
+* [Gladius](https://github.com/matthewlou/sturdy-guacamole/wiki/Gladius)
 
 **Abilities**:
 
